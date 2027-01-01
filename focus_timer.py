@@ -19,7 +19,7 @@ def total_focus_minutes(sessions: list[int]) -> int:
 def suggest_break(focus_minutes: int) -> int:
     if focus_minutes <= 0:
         return 0
-    return focus_minutes * 2
+    return 15 if focus_minutes >= 50 else 5
 
 
 if __name__ == "__main__":
